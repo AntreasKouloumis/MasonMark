@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "meta": {
+    "name": "Example house style",
+    "author": "Antreas Kouloumis",
+    "version": "1.0.0",
+    "minUnityVersion": "6000.0",
+    "renderPipeline": "URP"
+  },
+  "folders": [
+    { "id": "game-root", "path": "Assets/_Game", "role": "Everything the studio owns", "required": true, "severity": "error" },
+    { "id": "scripts", "path": "Assets/_Game/Scripts", "role": "C# code", "required": true, "severity": "warning" },
+    { "id": "prefabs", "path": "Assets/_Game/Prefabs", "role": "Prefabs", "required": true, "severity": "warning" },
+    { "id": "third-party", "path": "Assets/Plugins", "role": "Third party code, never edited", "required": false, "severity": "info" }
+  ],
+  "assemblies": [
+    { "id": "core", "name": "Game.Core", "path": "Assets/_Game/Scripts/Core", "rootNamespace": "Game.Core", "editorOnly": false, "allowedReferences": [], "severity": "error" },
+    { "id": "ui", "name": "Game.UI", "path": "Assets/_Game/Scripts/UI", "rootNamespace": "Game.UI", "editorOnly": false, "allowedReferences": ["Game.Core", "Unity.TextMeshPro"], "severity": "error" }
+  ],
+  "namespaces": { "root": "Game", "mirrorFolders": true, "skipFolders": ["Scripts"], "severity": "warning" },
+  "naming": [
+    { "id": "prefab-names", "assetType": "Prefab", "folder": "Assets/_Game/Prefabs", "pattern": "^[A-Z][A-Za-z0-9]*$", "severity": "warning" },
+    { "id": "scene-names", "assetType": "Scene", "folder": "Assets/_Game/Scenes", "pattern": "^[A-Z][A-Za-z0-9]*$", "severity": "warning" }
+  ],
+  "code": {
+    "banned": [
+      { "id": "no-var", "pattern": "\\bvar\\s", "message": "Use explicit types instead of var.", "severity": "warning" }
+    ],
+    "fileHeader": null,
+    "editorConfig": ".editorconfig"
+  },
+  "packages": [
+    { "id": "unitask", "name": "com.cysharp.unitask", "version": ">=2.5.0", "banned": false, "severity": "warning" }
+  ],
+  "architecture": [
+    "Data lives in ScriptableObjects; MonoBehaviours read it, they do not own it.",
+    "One bootstrap scene loads everything else."
+  ],
+  "exceptions": ["Assets/Plugins/**", "Assets/TextMesh Pro/**"]
+}

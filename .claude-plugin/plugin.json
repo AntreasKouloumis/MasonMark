@@ -1,0 +1,13 @@
+{
+  "name": "masonmark",
+  "version": "0.1.0",
+  "description": "Captures a studio's Unity house style as a blueprint (folders, assemblies, namespaces, naming, code rules), scaffolds new projects from it and flags drift. Part of OpusGrade.",
+  "author": {
+    "name": "Antreas Kouloumis",
+    "url": "https://www.antreaskouloumis.com"
+  },
+  "homepage": "https://github.com/AntreasKouloumis/MasonMark",
+  "repository": "https://github.com/AntreasKouloumis/MasonMark",
+  "license": "MIT",
+  "keywords": ["unity", "house style", "conventions", "project structure", "opusgrade"]
+}
