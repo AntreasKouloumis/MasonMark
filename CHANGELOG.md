@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Scaffold: Tools > MasonMark > Scaffold From Blueprint... creates the blueprint's folders, assembly definitions (with references to its other assemblies and the Editor platform for editor-only ones) and packages. Packages install from a git URL or, for Unity's own packages, a version number; others are listed to add by hand. Nothing that exists is overwritten.
+- 5 new EditMode tests (20 in total).
+
 ## 0.3.0
 
 - CI: `MasonMarkCI.Run` runs the drift checks in batch mode, writes a JUnit report and exits with 0 (pass), 1 (drift) or 2 (no or invalid blueprint). `-masonmarkFailOn` sets the lowest severity that fails the build.

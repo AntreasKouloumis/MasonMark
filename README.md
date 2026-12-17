@@ -14,7 +14,7 @@ Captures your Unity house style as a blueprint, scaffolds new projects from it a
 
 ## Status
 
-Early. The blueprint format and drift checks in the Editor and CI are in; scaffolding and the blueprint library come next.
+Early. The blueprint format, drift checks in the Editor and CI, and scaffolding are in; capture and the blueprint library come next.
 
 | Part | State |
 |---|---|
@@ -22,7 +22,7 @@ Early. The blueprint format and drift checks in the Editor and CI are in; scaffo
 | Agent skill: capture, check, sync | First version |
 | Drift checks in the Editor | Done, 10 tests in total |
 | CI (batch mode, JUnit report) | Done |
-| Scaffold a new project | Next |
+| Scaffold a new project | Done |
 | Blueprint library | Planned |
 
 ## Install
@@ -44,9 +44,10 @@ npx skills add AntreasKouloumis/MasonMark
 ## Use
 
 1. **Capture:** open the project whose structure you want to keep and ask your agent to capture its house style, or run `/masonmark capture` in Claude Code. It writes `masonmark.json` to the project root after asking about anything unclear.
-2. **Validate:** in Unity, pick **Tools > MasonMark > Validate Blueprint**.
-3. **Check:** in Unity, pick **Tools > MasonMark > Check Drift**. Double-click a finding to open the file at that line. Agents can run `/masonmark check` for the same report in chat.
-4. **Sync:** run `/masonmark sync` to write AGENTS.md and a house-style skill from the blueprint.
+2. **Scaffold:** in a new project, pick **Tools > MasonMark > Scaffold From Blueprint...** and choose a `masonmark.json`. It copies the blueprint in, then creates the folders, assembly definitions and packages it describes. It never changes anything that already exists, and lists packages it cannot install by itself.
+3. **Validate:** in Unity, pick **Tools > MasonMark > Validate Blueprint**.
+4. **Check:** in Unity, pick **Tools > MasonMark > Check Drift**. Double-click a finding to open the file at that line. Agents can run `/masonmark check` for the same report in chat.
+5. **Sync:** run `/masonmark sync` to write AGENTS.md and a house-style skill from the blueprint.
 
 ## CI
 
