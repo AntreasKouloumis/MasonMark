@@ -11,7 +11,7 @@ namespace OpusGrade.MasonMark.Editor.Drift {
 
         string Section { get; }
 
-        IEnumerable<DriftFinding> Check(Blueprint blueprint, string projectRoot);
+        IEnumerable<DriftFinding> Check(Blueprint blueprint, ProjectFiles project);
 
     }
 

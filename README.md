@@ -14,14 +14,14 @@ Captures your Unity house style as a blueprint, scaffolds new projects from it a
 
 ## Status
 
-Early. The blueprint format, loader and validator are in; drift checks, CI, scaffolding and the blueprint library come next.
+Early. The blueprint format and drift checks in the Editor are in; CI, scaffolding and the blueprint library come next.
 
 | Part | State |
 |---|---|
-| Blueprint format, loader, validator | Done, 4 tests |
+| Blueprint format, loader, validator | Done |
 | Agent skill: capture, check, sync | First version |
-| Drift checks in the Editor | Next |
-| CI (batch mode, JUnit report) | Planned |
+| Drift checks in the Editor | Done, 10 tests in total |
+| CI (batch mode, JUnit report) | Next |
 | Scaffold a new project | Planned |
 | Blueprint library | Planned |
 
@@ -45,7 +45,7 @@ npx skills add AntreasKouloumis/MasonMark
 
 1. **Capture:** open the project whose structure you want to keep and ask your agent to capture its house style, or run `/masonmark capture` in Claude Code. It writes `masonmark.json` to the project root after asking about anything unclear.
 2. **Validate:** in Unity, pick **Tools > MasonMark > Validate Blueprint**.
-3. **Check:** ask your agent to check a project against the blueprint, or run `/masonmark check`.
+3. **Check:** in Unity, pick **Tools > MasonMark > Check Drift**. Double-click a finding to open the file at that line. Agents can run `/masonmark check` for the same report in chat.
 4. **Sync:** run `/masonmark sync` to write AGENTS.md and a house-style skill from the blueprint.
 
 ## License

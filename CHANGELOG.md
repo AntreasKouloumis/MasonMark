@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.2.0
+
+- Drift checks in the Editor: Tools > MasonMark > Check Drift runs six checks (folders, assemblies, namespaces, naming, code patterns, packages) and lists every finding with its rule, file, line and severity. Double-click a finding to open the file at that line.
+- Findings carry a line number; exceptions take `*`, `**` and `?` globs.
+- 6 new EditMode tests on a temporary project (10 in total).
+
+## 0.1.0
 
 - Unity Editor package: blueprint model for `masonmark.json` (folders, assemblies, namespaces, naming, code rules, packages, architecture notes, exceptions), a loader that reports the line and position of a parse error, and a validator for duplicate ids, unknown assembly references and invalid patterns. Menu under Tools > MasonMark.
 - Drift check contracts: rules, findings and severities.

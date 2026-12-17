@@ -1,8 +1,8 @@
 {
   "name": "com.opusgrade.masonmark",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "displayName": "MasonMark",
-  "description": "Loads and validates a studio's Unity house style blueprint (masonmark.json), the base for scaffolding new projects and drift checks in the Editor and CI. Part of OpusGrade.",
+  "description": "Checks a Unity project against a studio's house style blueprint (masonmark.json) and lists every place it drifts: folders, assemblies, namespaces, naming, code patterns and packages. Part of OpusGrade.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [

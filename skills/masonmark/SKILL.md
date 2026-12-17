@@ -27,7 +27,9 @@ Pick the mode from the user's request or the command argument: `capture`, `check
 
 ## Check
 
-Until the package's drift checks ship, check by reading the project:
+If the MasonMark package is installed, tell the user to run **Tools > MasonMark > Check Drift** in Unity: its findings are deterministic and include line numbers. Then help fix what it lists.
+
+Without the package, check by reading the project:
 
 1. Load `masonmark.json`. If it is missing, offer to capture one.
 2. For each section, compare the project with the rules: required folders, assembly references outside `allowedReferences`, namespaces that do not match their folder, asset names that fail their pattern, banned code patterns, missing or banned packages.
