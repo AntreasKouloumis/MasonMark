@@ -1,6 +1,6 @@
 {
   "name": "com.opusgrade.masonmark",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "displayName": "MasonMark",
   "description": "Checks a Unity project against a studio's house style blueprint (masonmark.json) and lists every place it drifts: folders, assemblies, namespaces, naming, code patterns and packages. Part of OpusGrade.",
   "unity": "6000.0",

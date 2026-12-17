@@ -14,15 +14,15 @@ Captures your Unity house style as a blueprint, scaffolds new projects from it a
 
 ## Status
 
-Early. The blueprint format and drift checks in the Editor are in; CI, scaffolding and the blueprint library come next.
+Early. The blueprint format and drift checks in the Editor and CI are in; scaffolding and the blueprint library come next.
 
 | Part | State |
 |---|---|
 | Blueprint format, loader, validator | Done |
 | Agent skill: capture, check, sync | First version |
 | Drift checks in the Editor | Done, 10 tests in total |
-| CI (batch mode, JUnit report) | Next |
-| Scaffold a new project | Planned |
+| CI (batch mode, JUnit report) | Done |
+| Scaffold a new project | Next |
 | Blueprint library | Planned |
 
 ## Install
@@ -47,6 +47,21 @@ npx skills add AntreasKouloumis/MasonMark
 2. **Validate:** in Unity, pick **Tools > MasonMark > Validate Blueprint**.
 3. **Check:** in Unity, pick **Tools > MasonMark > Check Drift**. Double-click a finding to open the file at that line. Agents can run `/masonmark check` for the same report in chat.
 4. **Sync:** run `/masonmark sync` to write AGENTS.md and a house-style skill from the blueprint.
+
+## CI
+
+Run the same checks on a build server. Unity runs in batch mode, writes a JUnit report and exits with a code your pipeline can act on:
+
+```
+Unity -batchmode -nographics -projectPath . -executeMethod OpusGrade.MasonMark.Editor.CI.MasonMarkCI.Run -logFile -
+```
+
+| Option | Default | What it does |
+|---|---|---|
+| `-masonmarkReport <path>` | `MasonMarkReports/drift-junit.xml` | Where the JUnit report goes, relative to the project. |
+| `-masonmarkFailOn <level>` | `error` | Lowest severity that fails the build: `error`, `warning`, `info` or `never`. |
+
+Exit codes: `0` no drift at the fail level, `1` drift, `2` no `masonmark.json` or an invalid one. Every finding is a test case in the report, so test report viewers list each drift on its own line.
 
 ## License
 

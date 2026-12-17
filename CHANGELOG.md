@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- CI: `MasonMarkCI.Run` runs the drift checks in batch mode, writes a JUnit report and exits with 0 (pass), 1 (drift) or 2 (no or invalid blueprint). `-masonmarkFailOn` sets the lowest severity that fails the build.
+- 5 new EditMode tests (15 in total).
+
 ## 0.2.0
 
 - Drift checks in the Editor: Tools > MasonMark > Check Drift runs six checks (folders, assemblies, namespaces, naming, code patterns, packages) and lists every finding with its rule, file, line and severity. Double-click a finding to open the file at that line.
