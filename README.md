@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.png" width="96" alt="MasonMark"></p>
+
 # MasonMark
 
 Captures your Unity house style as a blueprint, scaffolds new projects from it and flags drift in the Editor and CI.
